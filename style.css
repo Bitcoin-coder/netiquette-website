@@ -1,0 +1,164 @@
+
+
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f6ff;
+    margin: 0;
+    padding: 0;
+    color: #26364a;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #071d3b, #1259a5, #318ce0);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 5px solid #70b7ff;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+header p {
+    color: #dceeff;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+nav {
+    background: white;
+    text-align: center;
+    padding: 18px 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #14599b;
+    text-decoration: none;
+    margin: 0 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #318ce0;
+    transform: translateY(-3px);
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+/* CONTENT CARDS */
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    border: 1px solid #dceaff;
+    border-left: 6px solid #2878c7;
+    box-shadow: 0 6px 20px rgba(25, 80, 140, 0.08);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(25, 80, 140, 0.14);
+}
+
+/* HEADINGS */
+h2 {
+    color: #14599b;
+    margin-top: 0;
+    font-size: 23px;
+}
+
+h3 {
+    color: #2878c7;
+}
+
+/* LISTS */
+li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+/* LINKS */
+a {
+    transition: 0.3s;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #071d3b, #1259a5);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 50px;
+    border-top: 4px solid #70b7ff;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* MOBILE DESIGN */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 45px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        padding: 13px 5px;
+    }
+
+    nav a {
+        margin: 5px 7px;
+        font-size: 13px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    section {
+        padding: 22px;
+        margin-bottom: 18px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
